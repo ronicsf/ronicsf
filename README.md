@@ -24,12 +24,13 @@ Profissional em transição para a área de Desenvolvimento de Software e Inteli
 * **Ferramentas & Ambiente:** Git, GitHub, Linux, VS Code
 
 
-**Bancos de Dados, IA & DevOps**  
-![PostgreSQL](https://shields.io)
-![MySQL](https://shields.io)
-![Google Gemini](https://shields.io)
-![Git](https://shields.io)
-![Linux](https://shields.io)
+**Bancos de Dados, IA & DevOps**
+![PostgreSQL](...)
+![MySQL](...)
+![Google Gemini](...)
+![Git](...)
+![Linux](...)
+
 
 ---
 
@@ -37,7 +38,7 @@ Profissional em transição para a área de Desenvolvimento de Software e Inteli
 
 #### 🩺 MedProtocol RAG — Assistente de Consulta a Protocolos Clínicos
 Sistema de **Geração Aumentada por Recuperação (RAG)** desenvolvido em Python e LangChain para consulta segura e auditável de protocolos oficiais do Ministério da Saúde e ANVISA.
-* **Repositório:** `://github.com` *(coloque o `https://` na frente direto no teclado)*
+* **Repositório:** [MedProtocol RAG](https://github.com)
 * **Destaques técnicos:** *Guardrails* contra alucinação, citação obrigatória de fonte e página, processamento em lotes (*batching*) com controle de taxa, persistência vetorial com **FAISS** e interface web em **Streamlit**.
 
 
