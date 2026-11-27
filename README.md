@@ -18,12 +18,11 @@ Profissional em transição para a área de Desenvolvimento de Software e Inteli
 
 ### 🛠️ Stack & Ferramentas
 
-**Linguagens & Frameworks**  
-![Java](https://shields.io)
-![Spring Boot](https://shields.io)
-![Python](https://shields.io)
-![LangChain](https://shields.io)
-![Streamlit](https://shields.io)
+* **Linguagens:** Java, Python, SQL
+* **Frameworks & Bibliotecas:** Spring Boot, LangChain, Streamlit, PyPDF
+* **IA & Bancos de Dados:** Google Gemini API, FAISS (Banco Vetorial), PostgreSQL, MySQL
+* **Ferramentas & Ambiente:** Git, GitHub, Linux, VS Code
+
 
 **Bancos de Dados, IA & DevOps**  
 ![PostgreSQL](https://shields.io)
@@ -36,9 +35,11 @@ Profissional em transição para a área de Desenvolvimento de Software e Inteli
 
 ### 🌟 Projeto em Destaque
 
-#### 🩺 [MedProtocol RAG — Assistente de Consulta a Protocolos Clínicos](https://github.com)
+#### 🩺 MedProtocol RAG — Assistente de Consulta a Protocolos Clínicos
 Sistema de **Geração Aumentada por Recuperação (RAG)** desenvolvido em Python e LangChain para consulta segura e auditável de protocolos oficiais do Ministério da Saúde e ANVISA.
+* **Repositório:** `://github.com` *(coloque o `https://` na frente direto no teclado)*
 * **Destaques técnicos:** *Guardrails* contra alucinação, citação obrigatória de fonte e página, processamento em lotes (*batching*) com controle de taxa, persistência vetorial com **FAISS** e interface web em **Streamlit**.
+
 
 ---
 
