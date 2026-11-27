@@ -24,13 +24,6 @@ Profissional em transição para a área de Desenvolvimento de Software e Inteli
 * **Ferramentas & Ambiente:** Git, GitHub, Linux, VS Code
 
 
-**Bancos de Dados, IA & DevOps**
-![PostgreSQL](...)
-![MySQL](...)
-![Google Gemini](...)
-![Git](...)
-![Linux](...)
-
 
 ---
 
