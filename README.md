@@ -45,5 +45,6 @@ Sistema de **Geração Aumentada por Recuperação (RAG)** desenvolvido em Pytho
 
 ### 📫 Vamos nos conectar?
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Gmail](https://shields.io)](mailto:ronic.s.ferreira@gmail.com)
+* **LinkedIn:** [Roni Ferreira](https://linkedin.com)
+* **E-mail:** ronic.s.ferreira@gmail.com
+
